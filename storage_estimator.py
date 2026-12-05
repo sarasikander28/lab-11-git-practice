@@ -23,7 +23,7 @@ transfer_seconds = total_megabits / upload_speed_mbps
 
 # Convert seconds into minutes
 transfer_minutes = transfer_seconds / 60
-
+print("\n===== STORAGE ESTIMATOR RESULTS =====")
 # Display the results
 print("Student:", student_name)
 print("Total storage (MB):", total_mb)
