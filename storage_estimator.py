@@ -27,6 +27,7 @@ print("\n===== STORAGE ESTIMATOR RESULTS =====")
 # Display the results
 print("Student:", student_name)
 print("Total storage (MB):", total_mb)
+print("total storage in gb ouput")
 print("Approx. total storage (GB):", total_gb)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
